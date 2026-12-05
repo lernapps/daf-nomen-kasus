@@ -12,7 +12,7 @@
     "@lernapps/app-templates": "^0.20.0",
     "@lernapps/tooling": "github:lernapps/tooling#5cd8fd9fc5d6c7d14ec29579739e00e6d6863785",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
+    "vite-plus": "1.5.1",
     "vue-tsc": "3.3.11"
   },
   "overrides": {
