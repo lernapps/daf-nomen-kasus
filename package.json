@@ -9,7 +9,7 @@
     "prepare": "lernapps hooks"
   },
   "devDependencies": {
-    "@lernapps/app-templates": "0.20.0",
+    "@lernapps/app-templates": "0.38.0",
     "@lernapps/tooling": "github:lernapps/tooling#c845b0078429c1f2502fe7b7ac0965884e1cf89b",
     "typescript": "6.0.3",
     "vite-plus": "1.4.0",
